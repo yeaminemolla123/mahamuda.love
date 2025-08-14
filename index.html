@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Happy Birthday my Love❤</title>
+  <link rel="stylesheet" href="mahamuda.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="adwaitlogo.jpg" type="image/jpg" />
+</head>
+<body>
+
+
+ 
+ 
+  <!-- Login Popup -->
+  <div id="login-popup" class="login-popup">
+    <div class="login-popup-content">
+      <div id="countdown" class="countdown-timer"></div>
+      <h2>Login to Continue</h2>
+      <form id="login-form">
+        <input type="text" id="username" placeholder="Username" autocomplete="off" required />
+        <input type="password" id="password" placeholder="dd/mm/yyyy" autocomplete="off" required />
+        <button type="submit">Login</button>
+        <p id="login-error" class="login-error"></p>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- Main Content (hidden until login) -->
+  <div id="main-content" style="display:none;">
+
+    <!-- Floating Background Particles -->
+    <div id="particles" class="particles"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1 class="typewriter" id="typewriter">Happy Birthday,Mahamuda! 💕</h1>
+        <p class="subtitle fade-in">The person you love is life’s most beautiful gift, whose presence makes everything feel complete.💞
+</p>
+        <div class="floating-hearts">
+          <div class="heart">💕</div>
+          <div class="heart">❤</div>
+          <div class="heart">💗</div>
+          <div class="heart">💖</div>
+          <div class="heart">💞</div>
+        </div>
+        <button class="cta-button" onclick="scrollToSection('gallery')">Start the Celebration 🎉</button>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+     <!--rite-->
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <h2 class="section-title">Your Beautiful Memories</h2>
+        <!--rite-->
+        <div class="gallery-grid">
+          <div class="photo-card" data-aos="fade-up" data-delay="100">
+            <div class="photo-container">
+              <img src=" 1d354f74-b9d5-4e16-8f09-8a9bd5dcf07b.jpeg " alt="Beautiful moment" />
+              <div class="photo-overlay">
+                <div class="photo-caption">Every moment with you is magical</div>
+                <button class="like-btn" onclick="toggleLike(this)"><span class="heart-icon">🤍</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="photo-card" data-aos="fade-up" data-delay="200">
+            <div class="photo-container">
+              <img src="4b8bb644-c80e-495c-b0d8-de52d24a31f2.jpeg  " alt="Sweet memory" />
+              <div class="photo-overlay">
+                <div class="photo-caption">Your smile lights up my world</div>
+                <button class="like-btn" onclick="toggleLike(this)"><span class="heart-icon">🤍</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="photo-card" data-aos="fade-up" data-delay="400">
+            <div class="photo-container">
+              <img src=" 8d024168-f8f9-4fca-bad6-a08edc423776.jpeg " alt="Love moment" />
+              <div class="photo-overlay">
+                <div class="photo-caption">My heart belongs to you</div>
+                <button class="like-btn" onclick="toggleLike(this)"><span class="heart-icon">🤍</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="photo-card" data-aos="fade-up" data-delay="500">
+            <div class="photo-container">
+              <img src=" 1626b08a-b4a7-4968-8b94-d98314f93bd7.jpeg " alt="Beautiful day" />
+              <div class="photo-overlay">
+                <div class="photo-caption">Creating memories together</div>
+                <button class="like-btn" onclick="toggleLike(this)"><span class="heart-icon">🤍</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="photo-card" data-aos="fade-up" data-delay="600">
+            <div class="photo-container">
+              <img src="ac72b1a8-0195-4c35-aa92-56d593fd03eb.jpeg " alt="Romantic moment" />
+              <div class="photo-overlay">
+                <div class="photo-caption">Forever and always</div>
+                <button class="like-btn" onclick="toggleLike(this)"><span class="heart-icon">🤍</span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Birthday Message Section -->
+    <section class="message-section" id="message">
+      <div class="container">
+        <div class="message-card">
+          <h2 class="message-title">A Special Message for You</h2>
+          <div class="message-content">
+            <p class="message-text fade-in-text">
+ The person you love is the most precious gift life could ever offer — a rare soul who walks into your world and quietly transforms everything. Their presence turns silence into music, loneliness into comfort, and ordinary days into extraordinary chapters of your life. Their smile can light up the darkest night, their touch can calm the deepest storms, and their love can heal the wounds you never thought could mend.            </p>
+            <p class="message-text fade-in-text">
+        With them, the smallest moments — a shared glance, a gentle laugh, a simple walk — become treasures you carry forever in your heart. They are your safe place, your greatest adventure, your home in human form, and with them, every heartbeat feels like a promise that life, no matter how hard, will always be worth living.     </p>
+            <p class="message-signature fade-in-text">
+              Happy Birthday, my friend! Here's to many more years of laughter, love, and beautiful memories together. 💕
+            </p>
+            <div class="message-hearts">
+              <span class="heart-animation">💖</span>
+              <span class="heart-animation">💗</span>
+              <span class="heart-animation">❤</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container box">
+        <p>&copy; 2025 Adwait Made with ❤ for the most amazing person in the world</p>
+      </div>
+    </footer>
+  </div>
+  <!-- FOOTER -->
+  
+
+  <script src="mahamuda.js"></script>
+</body>
+</html>
